@@ -1,30 +1,100 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Encontre vagas Front-End compatíveis com suas habilidades.">
-    <link rel="stylesheet" href="assets/styles/index.style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Encontre vagas Front-End compatíveis com suas habilidades."
+    />
+    <link rel="stylesheet" href="assets/styles/index.style.css" />
     <title>SkillMatch Web</title>
-</head>
-<body>
-
+  </head>
+  <body>
     <header>
-        <h1>SkillMatch Web</h1>
-        <p>Encontre as vagas compatíveis com suas habilidades!</p>
+      <h1>SkillMatch Web</h1>
+      <p>Encontre as vagas compatíveis com suas habilidades!</p>
     </header>
 
     <main>
-        <section>
-            <h2>Bem-vindo ao SkillMatch</h2>
-            <p>Descubra seu nível de compatibilidade com vagas Front-End.</p>
-        </section>
+      <section>
+        <h2>Bem-vindo ao SkillMatch</h2>
+        <p>Descubra seu nível de compatibilidade com vagas Front-End.</p>
+      </section>
+
+      <section>
+        <h2>Meu perfil profissional</h2>
+        <p>Preencha seus dados para encontrar vagas compatíveis.</p>
+
+        <form id="form-candidato">
+          <div>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required />
+          </div>
+
+          <div>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div>
+            <label for="area">Área de interesse:</label>
+            <select name="area" id="area" required>
+              <option value="">Escolher</option>
+              <option value="frontend">Front-End</option>
+              <option value="backend">Back-End</option>
+              <option value="fullstack">Full-Stack</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="experiencia">Experiência profissional</label>
+            <select name="experiencia" id="experiencia" required>
+              <option value="">Escolher o nível de Experiência</option>
+              <option value="sem-experiencia">Sem Experiência</option>
+              <option value="estudante">Estudante</option>
+              <option value="junior">Júnior</option>
+              <option value="pleno">Pleno</option>
+            </select>
+            
+            <div>
+              <fieldset>
+              <legend>Você já trabalhou na área de desenvolvimento?</legend>
+              <input type="radio" id="trabalhou-sim" name="ja-trabalhou" value="sim" required>
+              <label for="trabalhou-sim">Sim</label>
+              <input type="radio" id="trabalhou-nao" name="ja-trabalhou" value="nao" required>
+              <label for="trabalhou-nao">Não</label>
+              </fieldset>
+            </div>
+            <div>
+              <fieldset>
+              <legend>Quais tecnologias você conhece?</legend>
+            <div>
+              <input type="checkbox" id="html" name="habilidades" value="html">
+              <label for="html">HTML</label>
+            </div>
+            <div>
+             <input type="checkbox" id="css" name="habilidades" value="css">
+              <label for="css">CSS</label> 
+            </div>
+            <div>
+             <input type="checkbox" id="javascript" name="habilidades" value="javascript">
+              <label for="javascript">JavaScript</label>
+              </div>
+              </fieldset>
+            </div>
+          </div>
+          <button type="submit">Encontrar vagas compatíveis</button>
+        </form>
+      </section>
+      <section id="resultados">
+        <h2>Vagas compatíveis</h2>
+        <div id="lista-vagas"></div>
+      </section>
     </main>
 
     <footer>
-        <p>Projeto desenvolvido para o curso Front-End.</p>
+      <p>Projeto desenvolvido para o curso Front-End.</p>
     </footer>
-
-</body>
+  </body>
 </html>
