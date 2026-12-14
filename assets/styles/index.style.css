@@ -1,120 +1,143 @@
 /* Configurações gerais da página */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /* Estilo do corpo da página */
 body {
-    font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
 
-
-    font-size: 16px;
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    line-height: 1.6;
+  font-size: 16px;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
 }
 
 /* cores principais do projeto */
 :root {
-    --cor-principal: #2563eb;
-    --cor-secundaria: #1e40af;
-    --cor-fundo: #f4f6f9;
-    --cor-texto: #333333;
+  --cor-principal: #2563eb;
+  --cor-secundaria: #1e40af;
+  --cor-fundo: #f4f6f9;
+  --cor-texto: #333333;
 }
 
 /* estilização do cabeçalho */
 header {
-    background-color: var(--cor-principal);
-    color: white;
-    padding: 24px;
-    text-align: center;
+  background-color: var(--cor-principal);
+  color: white;
+  padding: 24px;
+  text-align: center;
 }
 
 header h1 {
-    font-size: 32px;
-    margin-bottom: 8px;
+  font-size: 32px;
+  margin-bottom: 8px;
 }
 
 header p {
-    font-size: 16px;
-    margin-top: 8px;
+  font-size: 16px;
+  margin-top: 8px;
 }
 
 /* Área principal */
 main {
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 20px;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* estilização do formulário */
+footer {
+    text-align: center;
 }
 
 /* estilização do formulário */
 #form-candidato {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 #form-candidato > {
-    margin-bottom: 16px;
+  margin-bottom: 16px;
 }
 
 #form-candidato label {
-    display: block;
-    margin-top: 6px;
-    font-weight: bold;
+  display: block;
+  margin-top: 6px;
+  font-weight: bold;
 }
 
 #form-candidato input[type="radio"] + label,
 #form-candidato input[type="checkbox"] + label {
-    display: inline;
-    margin-left: 5px;
-    font-weight: normal;
+  display: inline;
+  margin-left: 5px;
+  font-weight: normal;
 }
 
 #form-candidato button {
-    background-color: var(--cor-principal);
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
+  background-color: var(--cor-principal);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
 #form-candidato button:hover {
-    background-color: var(--cor-secundaria);
+  background-color: var(--cor-secundaria);
 }
 
 #form-candidato input:focus,
 #form-candidato select:focus {
-    outline: 2px solid var(--cor-principal);
-    border-color: var(--cor-principal);
+  outline: 2px solid var(--cor-principal);
+  border-color: var(--cor-principal);
 }
 
 #resultados {
-    margin-top: 40px;
+  margin-top: 40px;
 }
 
 #resultados h2 {
-    color: var(--cor-principal);
-    margin-bottom: 20px;
-    font-size: 24px;
+  color: var(--cor-principal);
+  margin-bottom: 20px;
+  font-size: 24px;
 }
 
 #lista-vagas {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .cartao-vaga {
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .cartao-vaga h3 {
-    color: var(--cor-principal);
-    margin-bottom: 10px;
-    font-size: 20px;
+  color: var(--cor-principal);
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* estilização para celulares */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+  main {
+    padding: 12px;
+  }
+  header {
+    padding: 16px;
+  }
+  .cartao-vaga {
+    padding: 14px;
+  }
+  #form-candidato button {
+    width: 100%;
+  }
 }
