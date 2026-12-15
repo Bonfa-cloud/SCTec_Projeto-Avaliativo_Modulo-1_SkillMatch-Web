@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "empresa": "Inova Tecnologia",
+    "cargo": "Desenvolvedor Front-End Júnior",
+    "salario": 3500,
+    "habilidades": ["HTML", "CSS", "JavaScript"],
+    "modalidade": "Remoto"
+  },
+
+  {
+    "id": 2,
+    "empresa": "Conecta Tecnologias",
+    "cargo": "Desenvolvedor Back-End Júnior",
+    "salario": 4200,
+    "habilidades": ["HTML", "CSS", "PHP", "MySQL"],
+    "modalidade": "Híbrido"
+  },
+
+  {
+    "id": 3,
+    "empresa": "Web Criativa",
+    "cargo": "Desenvolvedor Full-Stack Júnior",
+    "salario": 5000,
+    "habilidades": ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+    "modalidade": "Presencial"
+  },
+
+  {
+    "id": 4,
+    "empresa": "DevMais Tecnologias",
+    "cargo": "Desenvolvedor Front-End Pleno",
+    "salario": 6500,
+    "habilidades": ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
+    "modalidade": "Remoto"
+  }
+]
